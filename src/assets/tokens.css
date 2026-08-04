@@ -1,0 +1,42 @@
+:root {
+  /* Cor - paleta "Central Music": veludo de palco (plum) + latao de instrumento (gold) */
+  --color-plum-900: #1C1730;
+  --color-plum-700: #2E2247;
+  --color-plum-500: #4A3868;
+  --color-plum-300: #8577A3;
+
+  --color-gold-600: #B08A1E;
+  --color-gold-500: #C9A227;
+  --color-gold-300: #E4C55E;
+
+  --color-paper: #FAFAF8;
+  --color-paper-dim: #F1EFEA;
+  --color-line: #E1DED6;
+
+  --color-text: #201B33;
+  --color-text-muted: #6B6478;
+  --color-text-on-dark: #F1EEF7;
+  --color-text-on-dark-muted: #B7ADC9;
+
+  --color-success: #3F7D53;
+  --color-success-bg: #E8F2EA;
+  --color-warning: #B5842A;
+  --color-warning-bg: #FBF1DE;
+  --color-danger: #A23E3E;
+  --color-danger-bg: #F7E7E4;
+  --color-info: #3D6C8A;
+  --color-info-bg: #E6EFF4;
+
+  /* Tipografia */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Layout */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(28, 23, 48, 0.06);
+  --shadow-md: 0 4px 16px rgba(28, 23, 48, 0.10);
+  --shadow-lg: 0 12px 32px rgba(28, 23, 48, 0.16);
+}
